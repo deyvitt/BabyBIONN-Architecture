@@ -1,4 +1,5 @@
 # BabyBIONN and B.R.A.I.N.: A Biologically Inspired Organic-Like Neural Network
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25440663.svg)](https://doi.org/10.5281/zenodo.25440663)
 
 **Author:** David KH Chan  
 **Affiliation:** Independent Researcher & Software Architect (Wildnerve AI)  
