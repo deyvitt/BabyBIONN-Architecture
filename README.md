@@ -39,7 +39,8 @@ If you find this whitepaper useful in your research or engineering work, please 
 
   
   note={Available at: https://doi.org/YOUR_NEW_DOI}
-}
+}```
 
-APA Format:
+
+**APA Format:**
 Chan, D. K. H. (2026). BabyBIONN and B.R.A.I.N.: A Biologically Inspired Organic-Like Neural Network with a Two-Way Neuro-Spiking–Tensor Converter. Wildnerve AI. https://doi.org/YOUR_NEW_DOI
