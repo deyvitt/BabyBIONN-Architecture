@@ -39,4 +39,4 @@ If you find this whitepaper useful in your research or engineering work, please 
 
   
   note={Available at: https://doi.org/YOUR_NEW_DOI}
-}
+}```
