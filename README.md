@@ -37,7 +37,7 @@ If you find this whitepaper useful in your research or engineering work, please 
   year={2026},
   institution={Wildnerve AI},
   url={https://github.com/deyvitt/BabyBIONN-Architecture},
-  note={Available at: https://doi.org/YOUR_NEW_DOI}
+  note={Available at: https://doi.org/10.5281/zenodo.25440663}
 }
 ```
 
