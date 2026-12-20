@@ -3,7 +3,7 @@
 **Author:** David KH Chan  
 **Affiliation:** Independent Researcher & Software Architect (Wildnerve AI)  
 **Date:** November 2026  
-**DOI:** [10.5281/zenodo.YOUR_NEW_DOI]([https://doi.org/10.5281/zenodo.25440663))
+**DOI:** [10.5281/zenodo.25440663]([https://doi.org/10.5281/zenodo.25440663))
 
 ## 📄 Overview
 This whitepaper explains the BabyBIONN Architecture, a Biologically Inspired Organic-like Neural Network built to closely emulate biological neural synapses. It is a post-Transformer, layer-less architecture featuring dynamically spawning digital neurons called **Virtual Neuron Instances (VNIs)**, which interact with each other to form persistent, history-bearing digital "synapses".
