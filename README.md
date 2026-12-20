@@ -13,7 +13,7 @@ At its core, BabyBIONN bridges the gap between Spiking Neural Networks (SNNs) an
 This converter gives rise to the **Unorthodox Dynamic Engineering Paradigm (UDEP)** and the **B.R.A.I.N. (BabyBIONN Reinforced Artificial Intelligence Network)** mesh, where associations are not computed at read-time via similarity, but are maintained as persistent objects shaped by co-activation, Hebbian plasticity, and retrograde confirmation.
 
 ## 📥 Download
-- [📄 Download Full Whitepaper (PDF)](./BabyBIONN%20Whitepaper%20v2.pdf)
+- [📄 Download Full Whitepaper (PDF)](./BabyBIONN%20Whitepaper%20v3.pdf)
 
 ## 📌 Key Contributions
 1. **The Two-Way Converter:** Specifies the architectural bridge between SNN and Transformer paradigms, solving the historical integration gap.
