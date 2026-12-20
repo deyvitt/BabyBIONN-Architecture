@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this whitepaper, please cite it as below."
+title: "BabyBIONN and B.R.A.I.N.: A Biologically Inspired Organic-Like Neural Network with a Two-Way Neuro-Spiking–Tensor Converter"
+authors:
+  - family-names: Chan
+    given-names: David KH
+    affiliation: "Wildnerve AI"
+version: 1.0.0
+date-released: 2026-12-20
+doi: "10.5281/zenodo.YOUR_NEW_DOI"
+url: "https://github.com/deyvitt/BabyBIONN-Architecture"
+keywords:
+  - "BabyBIONN"
+  - "B.R.A.I.N."
+  - "Spiking Neural Networks"
+  - "Transformers"
+  - "UDEP"
+  - "Virtual Neuron Instances"
+  - "Neuro-Spiking-Tensor Converter"
+license: CC-BY-4.0
