@@ -36,7 +36,21 @@ If you find this whitepaper useful in your research or engineering work, please 
   year={2026},
   institution={Wildnerve AI},
   url={https://github.com/deyvitt/BabyBIONN-Architecture},
-
-  
   note={Available at: https://doi.org/YOUR_NEW_DOI}
-}```
+}
+**BibTeX:**
+
+```bibtex
+@techreport{chan2026babybionn,
+  title={BabyBIONN and B.R.A.I.N.: A Biologically Inspired Organic-Like Neural Network with a Two-Way Neuro-Spiking–Tensor Converter},
+  author={Chan, David KH},
+  year={2026},
+  institution={Wildnerve AI},
+  url={https://github.com/deyvitt/BabyBIONN-Architecture},
+  note={Available at: https://doi.org/YOUR_NEW_DOI}
+}
+```
+
+**APA Format:**
+Chan, D. K. H. (2026). *BabyBIONN and B.R.A.I.N.: A Biologically Inspired Organic-Like Neural Network with a Two-Way Neuro-Spiking–Tensor Converter*. Wildnerve AI. https://doi.org/YOUR_NEW_DOI
+
